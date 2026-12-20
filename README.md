@@ -67,5 +67,20 @@ Carelytics/
 `dashboard/images/powerbi/` holds screenshots of the Power BI pages (`01_executive_summary`, `02_patient_analytics`, `03_disease_analysis`, `04_revisit_outcomes`, `05_financial_cost`, `06_analytical_commentary`), refreshed from the final star schema so their KPI cards match the notebook. The dashboard age groups (under 18, 18-30, 31-50, 51-70, 71+) differ from the notebook bands (0-17, 18-34, 35-49, 50-64, 65+). `dashboard/images/` also holds PNG exports of the notebook's print-ready dashboard (Part 6): `00_cover`, `01_executive_summary`, `02_patient_analytics`, `03_disease_analysis`, `04_revisit_outcomes`, `05_financial_cost`, `06_statistics`.
 
 ## Team
+## Team
 
-Team leader: مكرم ميشيل توماس (202202509). Members: محمد حسين باسل (202200073), احمد بدر صلاح (202200545), احمد محمد جمال سعد (212102783), فاطمة محمد امين السيد (202205302), احمد حسام الدين محمد محمد (23018182).
+| Role | Name | ID |
+| :--- | :--- | :--- |
+| Team Leader | <bdi>توماس ميشيل مكرم</bdi> | `202202509` |
+| Member | <bdi>باسل حسين محمد</bdi> | `202200073` |
+| Member | <bdi>أحمد بدر صلاح</bdi> | `202200545` |
+| Member | <bdi>أحمد محمد جمال سعد</bdi> | `212102783` |
+| Member | <bdi>فاطمة محمد أمين السيد</bdi> | `202205302` |
+| Member | <bdi>أحمد حسام الدين محمد محمد</bdi> | `23018182` |
+
+- **Supervised by:** Dr. Aya Allah Adel
+- **Course:** Business Intelligence
+- **University:** October 6 University
+- **Date:** December 2026
+```[cite: 17, 18]
+ **Preview** فوق المحرر عشان تتأكد من الشكل النهائي قبل الـ Commit.
