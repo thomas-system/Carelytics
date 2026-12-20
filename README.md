@@ -27,7 +27,7 @@ Best test ROC-AUC is 0.618 (weighted ensemble), so discrimination is modest and 
 
 | Phase | Deliverable | File |
 |---|---|---|
-| 1. Problem definition | Section 1 of the documentation | `docs/Carelytics_Documentation.pdf` |
+| 1. Problem definition | define the 30-day return problem, clinical/financial scope, and target KPIs| `docs/Carelytics_Documentation.pdf` |
 | 2. EDA | Cleaning, exploration, annotated charts | `python/Carelytics_Complete_v5.ipynb` (Parts 1 to 3) |
 | 3. Data visualisation | Power BI dashboard (7 pages) and PNG exports | `dashboard/Carelytics_Dashboard_Final.pbix`, `dashboard/images/` |
 | 4. Intelligence part | Model comparison and analysis questions Q5 to Q8 | `python/Carelytics_Complete_v5.ipynb` (Parts 4 to 5B) |
