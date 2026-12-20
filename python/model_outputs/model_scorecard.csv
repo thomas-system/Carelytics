@@ -1,0 +1,6 @@
+task,type,best model,test result vs baseline,extra
+Return within 30 days,classification,ensemble (weighted),AUC 0.62 · AP 0.40 (random 0.32),top-10% lift 1.5×
+Return within 90 days,classification,ensemble (weighted),AUC 0.61 · AP 0.48 (random 0.39),top-10% lift 1.3×
+Return within 180 days,classification,ensemble (weighted),AUC 0.63 · AP 0.62 (random 0.51),top-10% lift 1.4×
+Claim amount,regression,ensemble (weighted),R² 0.27 (baseline -0.18) · median error 11%,73% within ±25%
+Diagnosis group,13-class,ensemble (rare-group tuned),accuracy 53% (baseline 28%) · balanced 25%,top-3 68%

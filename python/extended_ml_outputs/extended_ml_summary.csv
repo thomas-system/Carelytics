@@ -1,0 +1,9 @@
+analysis,headline result
+Segmentation,"2 segments, silhouette 0.48, stability 0.99"
+High-cost detection,top-10% flag captures 74% of next-year cost (AUC 0.96)
+Anomaly detection,"2,323 claims flagged (1.0%); 85% also fail a simple z-score rule"
+Claim cost intervals,80% range covers 79% of unseen claims
+Survival (time to return),"21% return within 30 days, 38% within a year"
+Comorbidity,247 pairs; strongest Diabetes Unspecified + Diabetes Type 1 (lift 9.0)
+Next-diagnosis sequence,accuracy 56% vs 35% majority and 50% same-as-last
+Forecast,"monthly claims: gradient boosting (lags), 9% error on the last 12 months (naive 13%)"
