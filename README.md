@@ -67,7 +67,6 @@ Carelytics/
 `dashboard/images/powerbi/` holds screenshots of the Power BI pages (`01_executive_summary`, `02_patient_analytics`, `03_disease_analysis`, `04_revisit_outcomes`, `05_financial_cost`, `06_analytical_commentary`), refreshed from the final star schema so their KPI cards match the notebook. The dashboard age groups (under 18, 18-30, 31-50, 51-70, 71+) differ from the notebook bands (0-17, 18-34, 35-49, 50-64, 65+). `dashboard/images/` also holds PNG exports of the notebook's print-ready dashboard (Part 6): `00_cover`, `01_executive_summary`, `02_patient_analytics`, `03_disease_analysis`, `04_revisit_outcomes`, `05_financial_cost`, `06_statistics`.
 
 ## Team
-## Team
 
 | Role | Name | ID |
 | :--- | :--- | :--- |
@@ -83,4 +82,3 @@ Carelytics/
 - **University:** October 6 University
 - **Date:** December 2026
 ```[cite: 17, 18]
- **Preview** فوق المحرر عشان تتأكد من الشكل النهائي قبل الـ Commit.
