@@ -4,8 +4,9 @@ Business Intelligence project, October 6 University. Supervised by Dr. Aya Allah
 
 Hospitals and insurers want to know which patients are likely to come back soon, because repeat visits drive cost and workload. Carelytics cleans a noisy medical-claims extract (Jan 2015 to Aug 2025), analyses cost and utilisation, and trains classification models that predict a return visit within 30 days.
 
-- **Dataset (Google Drive):** [ADD GOOGLE DRIVE LINK TO anonymized_data.csv] (hosted outside the repo because of its size)
-- **Repository:** [ADD REPOSITORY LINK]
+- **Dataset (Google Drive):** [Download anonymized_data.csv](https://drive.google.com/file/d/1Hf2A1lm7ANznRZ0KQyKBpz0QaESfxqOa/view?usp=drive_link) (hosted outside the repo because of its size)
+- **Repository:** https://github.com/thomas-system/Carelytics
+- **Releases (`v1.0.0`):** Heavy artifacts excluded from `main` (`cleaned_data.csv`, `return_30_model.joblib`, `claim_amount_model.joblib`, `diagnosis_group_model.joblib`) are attached under the `v1.0.0` release assets.
 
 ## Key numbers
 
@@ -34,7 +35,7 @@ Best test ROC-AUC is 0.618 (weighted ensemble), so discrimination is modest and 
 
 ## Repository layout
 
-```
+```text
 Carelytics/
 |-- README.md
 |-- docs/
@@ -53,32 +54,3 @@ Carelytics/
     `-- images/
         |-- powerbi/                        screenshots of the Power BI pages
         `-- (00-06 *.png)                   PNG exports of the notebook dashboard (cover + 6 sections)
-```
-
-## How to run
-
-1. Download `anonymized_data.csv` from the Drive link above and put it next to the notebook in `python/`.
-2. `pip install -r python/requirements.txt`
-3. Open `python/Carelytics_Complete_v5.ipynb` and choose **Run All**. It writes `cleaning_outputs/cleaned_data.csv` and `observed_patient_days.csv`.
-4. Optional interactive dashboard: from `python/`, run `streamlit run app.py`.
-
-## Dashboard images
-
-`dashboard/images/powerbi/` holds screenshots of the Power BI pages (`01_executive_summary`, `02_patient_analytics`, `03_disease_analysis`, `04_revisit_outcomes`, `05_financial_cost`, `06_analytical_commentary`), refreshed from the final star schema so their KPI cards match the notebook. The dashboard age groups (under 18, 18-30, 31-50, 51-70, 71+) differ from the notebook bands (0-17, 18-34, 35-49, 50-64, 65+). `dashboard/images/` also holds PNG exports of the notebook's print-ready dashboard (Part 6): `00_cover`, `01_executive_summary`, `02_patient_analytics`, `03_disease_analysis`, `04_revisit_outcomes`, `05_financial_cost`, `06_statistics`.
-
-## Team
-
-| Role | Name | ID |
-| :--- | :--- | :--- |
-| Team Leader | <bdi>توماس ميشيل مكرم</bdi> | `202202509` |
-| Member | <bdi>باسل حسين محمد</bdi> | `202200073` |
-| Member | <bdi>أحمد بدر صلاح</bdi> | `202200545` |
-| Member | <bdi>أحمد محمد جمال سعد</bdi> | `212102783` |
-| Member | <bdi>فاطمة محمد أمين السيد</bdi> | `202205302` |
-| Member | <bdi>أحمد حسام الدين محمد محمد</bdi> | `23018182` |
-
-- **Supervised by:** Dr. Aya Allah Adel
-- **Course:** Business Intelligence
-- **University:** October 6 University
-- **Date:** December 2026
-```[cite: 17, 18]
