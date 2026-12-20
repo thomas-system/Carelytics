@@ -72,12 +72,12 @@ Carelytics/
 
 | Role | Name | ID |
 | :--- | :--- | :--- |
-| Team Leader | <bdi>توماس ميشيل مكرم</bdi> | `202202509` |
-| Member | <bdi>باسل حسين محمد</bdi> | `202200073` |
-| Member | <bdi>أحمد بدر صلاح</bdi> | `202200545` |
-| Member | <bdi>أحمد محمد جمال سعد</bdi> | `212102783` |
-| Member | <bdi>فاطمة محمد أمين السيد</bdi> | `202205302` |
-| Member | <bdi>أحمد حسام الدين محمد محمد</bdi> | `23018182` |
+| Team Leader-Power BI | <bdi>توماس ميشيل مكرم</bdi> | `202202509` |
+| Power BI | <bdi>باسل حسين محمد</bdi> | `202200073` |
+| Power BI | <bdi>أحمد بدر صلاح</bdi> | `202200545` |
+| Python | <bdi>أحمد محمد جمال سعد</bdi> | `212102783` |
+| Python | <bdi>فاطمة محمد أمين السيد</bdi> | `202205302` |
+| Python | <bdi>أحمد حسام الدين محمد محمد</bdi> | `23018182` |
 
 - **Supervised by:** Dr. Aya Allah Adel
 - **Course:** Business Intelligence
